@@ -96,7 +96,7 @@ const playersArbys = [
         image: "images/face.jpg",
         username: ".FACE",
         otherNames: "MrPeepyDeepy, FacexRandomYaoi22, FFAACCEE",
-        created: "idk",
+        created: "23rd January, 2021",
         quote: "'Big butt and likes to eat nuts'",
         bio: "FACE was quite the quirky character. He thinks he's the main character but he's actually such a loser. Just kidding! He likes anime, manga, ice cream and has a cat name Little Cat. He hosted FaceFashion and was friends with Rutbrew. He was part of the FriendshipAlliance. He won Coal's Gambit once"
     },
@@ -215,6 +215,7 @@ const playersArbysButNotReally = [
         username: "",
         otherNames: "",
         created: "",
+        quote: "",
         bio: "Chad was a younger member of the community, and started off with TotalDramaElitey. He and Cheese King later made SigmasVsRizzers, which was heavily inspired by BoysVsGirlsBG.",
     },
     {
@@ -467,8 +468,8 @@ const randomsButNotReally = [
         username: "BartSimBro",
         otherNames: "Bart",
         created: "December 29, 2018",
-        quote: "",
-        bio: ""
+        quote: "'Thanks for every memory that I have made on Rec Room. I hope I will remember you all and I hope you all live your best lives'",
+        bio: "Bart was an OG total drama player, coming out with 4 wins in Total Drama Gmod and even hosting the final event ever in Gmods map. He used to work for evil Roxy hosting PartyMayhem, but back when it was just called last to leave."
     },
     {
         name: "Beans",
@@ -826,7 +827,12 @@ const randoms = [
     },
     {
         name: "ColleenB",
-        image: "images/colleenb.jpg"
+        image: "images/colleenb.jpg",
+        username: "ColleenB",
+        otherNames: "N/A",
+        created: "N/A",
+        quote: "'All board, the toxic gossip train! Chugging down the tracks of misinformation'",
+        bio: "ColleenB made a very strange room called ^ToxicGossipTrain which was a bunch of holotars of her singing the same song over and over. It was very mysterious and scary"
     },
     {
         name: "Daisy Mae",
@@ -846,11 +852,21 @@ const randoms = [
     },
     {
         name: "Epicotter",
-        image: "images/epicotter.jpg"
+        image: "images/epicotter.jpg",
+        username: "EpicOtter",
+        otherNames: "N/A",
+        created: "N/A",
+        quote: "'HE KEEPS TELEPORTING ME TO AN ISLAND!'",
+        bio: "Epicotter liked climbing and parkour. He took part in TotalDramaTurtles as a spectator and started raging because Meme kept teleporting him away from everyone so he rage quit. He also took part in TotalDramaMechanism at some point I think as well."
     },
     {
         name: "EvilSuperNova",
-        image: "images/evilsupernova.jpg"
+        image: "images/evilsupernova.jpg",
+        username: "EvilSuperNova",
+        otherNames: "N/A",
+        created: "July 11th, 2025",
+        quote: "'thanks for being my friend and always helping me'",
+        bio: "EvilSuperNova joined TowerOfSpirallingDoom as one of his first games in rec room. He struggled with the tower so we made it easier so he could finally beat it. He was very wholesome and pure. He took part in 1 elitey event which he left after 5 eliminations because he said it was boring."
     },
     {
         name: "Feddy",
@@ -866,7 +882,12 @@ const randoms = [
     },
     {
         name: "FriendlyHampster",
-        image: "friendlyhampster.jpg"
+        image: "friendlyhampster.jpg",
+        username: "N/A",
+        otherNames: "N/A",
+        created: "N/A",
+        quote: "N/A",
+        bio: "FriendlyHampster joined one of the first ever ForestFashion events ever hosted, and Elitey and bluepanda thought he was really funny. A week later, they checked the leaderboard to see how much time they spent building the room, and FriendlyHampster was at the top of the scoreboard. In a little over a week, he spent 70 hours in the room. He continued to join events for the next couple of weeks before disappearing in late 2023."
     },
     {
         name: "Grandma",
@@ -906,7 +927,13 @@ const randoms = [
     },
     {
         name: "LilTiger",
-        image: "images/liltiger.jpg"
+        image: "images/liltiger.jpg",
+        username: "Springs112",
+        otherNames: "JIA",
+        created: "N/A",
+        quote: "Doesn't deserve a quote",
+        bio: ""
+
     },
     {
         name: "LukeNukeBoy",
@@ -914,7 +941,12 @@ const randoms = [
     },
     {
         name: "Mariana",
-        image: "images/mariana.jpg"
+        image: "images/mariana.jpg",
+        username: "Mariana12",
+        otherNames: "N/A",
+        created: "2025",
+        quote: "'When you joining the room back?'",
+        bio: "Mariana had his first rec room experience in ^RumJugRoyal and instantly added Memegod2304. He then proceeded to constantly join the map, checking up on Meme and Gamer and testing features of the game for them. He played on playstation and was a mute player. He is now lost media as there is no pictures proving he ever existed."
     },
     {
         name: "Maya",
@@ -949,6 +981,15 @@ const randoms = [
         image: "images/seabinky.jpg"
     },
     {
+        name: "Soleil",
+        image: "images/soleil.jpg",
+        username: "SimplyHarlow",
+        otherNames: "Harlow",
+        created: "2021",
+        quote: "'Good luck, don't suck, and don't fuck it up.'",
+        bio: "Soleil was the host of SkyHighFashion, arguablye the most popular fashion show in Rec Room. He was a sassy, flamboyant, and entertaining host that loved what he did. However, on July 26th, 2024, he announced that he would be taking a short break from Rec Room. After that, he deleted his discord account and was never seen again.",
+    },
+    {
         name: "Son Pug",
         image: "images/son pug.jpg"
     },
@@ -958,7 +999,12 @@ const randoms = [
     },
     {
         name: "SquishyPenguin",
-        image: "images/squishypenguin.jpg"
+        image: "images/squishypenguin.jpg",
+        username: "SquishyPenguinStar",
+        otherNames: "Squishy, Star",
+        created: "2022",
+        quote: "They didn't speak or type once so they have no quote.",
+        bio: "Squishy was completely silent, they never typed or said anything. They played FloatingFashion and only changed their hat to correspond to the theme. They are most known for somehow achieving a strange pose that looked like they were surfing on screen mode."
     },
     {
         name: "Sunny",
