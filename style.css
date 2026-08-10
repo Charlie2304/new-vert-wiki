@@ -3,6 +3,14 @@
   .container {
     max-width: 1200px;
   }
+  .player-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+    max-width: 1200px;
+    margin: 0 auto;
+    
+}
 }
 
 /* For tablets (768px to 1023px) */
@@ -10,6 +18,14 @@
   .container {
     max-width: 90%;
   }
+  .player-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 1200px;
+    margin: 0 auto;
+    
+}
 }
 
 /* For mobile phones (under 767px) */
@@ -17,6 +33,14 @@
   .container {
     max-width: 100%;
   }
+  .player-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    max-width: 1200px;
+    margin: 0 auto;
+    
+}
 }
 
 *{
@@ -38,14 +62,14 @@
 }
 
 
-.player-grid {
+/* .player-grid {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
     gap: 25px;
     max-width: 1200px;
     margin: 0 auto;
     
-}
+} */
 
 .card{
     border:2px solid black;

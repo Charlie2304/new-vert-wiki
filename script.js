@@ -208,6 +208,8 @@ const playersArbysButNotReally = [
         username:"rutbrew",
         otherNames: "",
         created: "May 22nd, 2022",
+        quote: "Hard to soar with eagles when you are surrounded by turkeys.",
+        bio: "Brew was a funny and creative Sponge bob loving player in the total drama community. He mostly played events helping out his friend FACE as much as he could. Outside of total dramas brew was a very talented builder, building maps such as the O zone,bikini bottom kelpocalypse, Monkey business and watching paint dry. But brew had a shared interest in fashion shows with his friend FACE and even created a few fashion shows such as  Outfit-Overload jungle fashion and helped FACE create FACE-FASHION which ended up being his most popular work. Brew liked sharing his creativity with his friends by making them various types of inventions and dorm skins for his friends but mostly just FACE, Brew also knew his way around with a pen because brew was great at drawing designing, creating various custom shirts and used rec room studio to create and import logos for his games. Brew likes his friend FACE."
     },
     {
         name: "Chad",
@@ -407,7 +409,7 @@ const vertabrae = [
         name: "Strard",
         image: "images/strard.jpg",
         username: "Strard",
-        otherNames: "",
+        otherNames: "N/A",
         created: "April 18th, 2023",
         quote: "",
         bio: ""
@@ -547,11 +549,11 @@ const randomsButNotReally = [
     {
         name: "Gerfy",
         image: "images/gerfy.jpg",
-        username: "gerfy.",
-        otherNames: "",
+        username: "GerfyGub",
+        otherNames: "Professor Frube",
         created: "February 12, 2021",
-        quote: "",
-        bio: ""
+        quote: "STUFF MAN GUY.",
+        bio: "Gerfy was an OG total drama player, winning total drama gmod against Mr-Turtles in its early days. He was very chill and well liked by majority of the community. He worked for Roxy as a cohost in LastToLeave where he basically did nothing. He was very good and making and beating parkour and was a part of stomp toasts parkour prodigy discord server reaching the Grandmaster rank."
     },
     {
         name: "God",
@@ -631,7 +633,12 @@ const randomsButNotReally = [
     },
     {
         name: "MarcoPolo",
-        image: "images/marcopolo.jpg"
+        image: "images/marcopolo.jpg",
+        username: "MarCopolo",
+        otherNames: "N/A",
+        created: "N/A",
+        quote: "N/A",
+        bio: "MarcoPolo was the uncle of Kdawg and occasionally competed in his events or LastToLeave events when Memegod2304 hosted them. There is not much more info about him but he sounded like a grown man and was a nice guy."
     },
     {
         name: "Max",
@@ -844,7 +851,12 @@ const randoms = [
     },
     {
         name: "Eddie Munson",
-        image: "images/eddiemunson.jpg"
+        image: "images/eddiemunson.jpg",
+        username: "Teodore",
+        otherNames: "Tiddles, Theodore, Eddie Munson",
+        created: "N/A",
+        quote: "N/A",
+        bio: "Teodore was found in a random rec centre by Memegod2304. His first appearence was in Elitey's last to leave when Meme randomly invited his friendslist and he joined. People found him ammusing because he was a random little child. After this point he actively joined all sorts of competition events but he unfortunately never won any. He also really liked roleplay games and made his own last to fall."
     },
     {
         name: "Ellipsis",
@@ -870,7 +882,12 @@ const randoms = [
     },
     {
         name: "Feddy",
-        image: "images/feddy.jpg"
+        image: "images/feddy.jpg",
+        username: "That_Feddy",
+        otherNames: "Feddy",
+        created: "N/A",
+        quote: "M/A",
+        bio: "Feddy was a fashion show pro who would often attend and win fashion shows. He hosted his own fashion show called Aquatic Fashion. He made unnecesary drama with GameFrenzy by consistantly hating on FloatingFashion which annoyed Gamerplayz leading to players of each game hating each other. He was quite rude and not very chill."
     },
     {
         name: "Flipperdee",
@@ -911,7 +928,12 @@ const randoms = [
     },
     {
         name: "IndianMan",
-        image: "images/indianman.jpg"
+        image: "images/indianman.jpg",
+        username: "IndianMan82",
+        otherNames: "N/A",
+        created: "N/A",
+        quote: "N/A",
+        bio: ""
     },
     {
         name: "Junay",
