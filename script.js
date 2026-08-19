@@ -30,6 +30,15 @@ const playersArbys = [
         bio: "Ace was a not so family friendly user. He was prepubescent Hispanic and Racist, and in his later days of Rec Room, mainly played in Mr Turtles Football league. His known Total Drama wins are in TotalDramaElitey, TotalDramaTom, TotalDramaBounty, and TotalDramaGmod"
     },
     {
+        name: "brew",
+        image: "images/rutbrew.jpg",
+        username:"rutbrew",
+        otherNames: "",
+        created: "May 22nd, 2022",
+        quote: "Hard to soar with eagles when you are surrounded by turkeys.",
+        bio: "Brew was a funny and creative Sponge bob loving player in the total drama community. He mostly played events helping out his friend FACE as much as he could. Outside of total dramas brew was a very talented builder, building maps such as the O zone,bikini bottom kelpocalypse, Monkey business and watching paint dry. But brew had a shared interest in fashion shows with his friend FACE and even created a few fashion shows such as  Outfit-Overload jungle fashion and helped FACE create FACE-FASHION which ended up being his most popular work. Brew liked sharing his creativity with his friends by making them various types of inventions and dorm skins for his friends but mostly just FACE, Brew also knew his way around with a pen because brew was great at drawing designing, creating various custom shirts and used rec room studio to create and import logos for his games. Brew likes his friend FACE."
+    },
+    {
         name: "Brit",
         image: "images/brit.jpg",
         username: "Brit..",
@@ -47,15 +56,7 @@ const playersArbys = [
         quote: "'Who's my good boy? You are!'",
         bio: "Broken Child was kind of a freak."
     },
-    {
-        name: "Bucket",
-        image: "images/bucket.jpg",
-        username: "ArcticDarks",
-        otherNames: "",
-        created: "",
-        quote: "",
-        bio: "Bucket was another mute, but he occasionally spoke. He was a little toxic, and his best friend was Moon. He followed Elitey around a lot, and usually voted with him. He was most known for hacking into unactive Fortnite accounts and reselling them. He once got one of his hacker friends to make an exact copy of the room 'DragonBallZPVP2', and offered it to bluepanda. But for some reason, he sent a screenshot of the copied room to the original room's creator, and him and bluepanda almost got banned by GodSeb."
-    },
+
     {
         name: "COAL",
         image: "images/coal.jpg",
@@ -77,9 +78,9 @@ const playersArbys = [
     {
         name: "DinoCoolGuy41",
         image: "images/dinocoolguy41.jpg",
-        username: "DinoCoolGuy41",
+        username: "dinocoolguy41",
         otherNames: "Dino, RAL",
-        created: "",
+        created: "December 25th, 2020",
         quote: "'Neato burrito!'",
         bio: "Dino was the non-violent member of the community. Ever since he (backstory something to do with elitey), he decided that from then on, he would always vote for himself in every competition game. He hosted TotalDramaJurasilly and co-hosted EvictionNotice."
     },
@@ -105,7 +106,7 @@ const playersArbys = [
         image: "images/gamerplayzzz.jpg",
         username: "Gamerplayzzz",
         otherNames: "Gamer, GamerThePlayz, PlaymerGays",
-        created: "October 6th, 2021",
+        created: "March 8th, 2021",
         quote: "'That's a dirty h**.'",
         bio: "Gamer was by far the laggiest total drama player, but that didn't stop him from making it far and having a good time! He was very outgoing and easy to talk to, by far one of the nicest people in the competition community. He co-founded GameFrenzy and made some games such as RumJugRoyale and GameFrenzySimonSays. His rec room goal was to win the fans vs favourites event in disventure camp but unfortunately this win was stolen from him by Elitey. He would be a very good comentator. His only ever win was the MobyVerse win in TotalDramaTurtles."
     },
@@ -123,7 +124,7 @@ const playersArbys = [
         image: "images/mobyflagmaster.jpg",
         username: "Mobyflagmaster",
         otherNames: "",
-        created: "",
+        created: "January 31st 2021",
         quote: "Yep im a mysonigst",
         bio: "Moby was the most infamous total drama player, he won a lot of games just by being himself. He was very silly and goofy and didn't take events too seriously. He was very entertaining and was always the butt of the community's jokes. People would make fat jokes and make fun of him for his terrible luck. He often gave wins away to random junior e.g Persephone and TenseScorpion. He was British and in all of Eliteys 'amazing' holiday videos. His biggest weaknesses were pebbles and spending too much time in Gmods map. He was a host for game frenzy and in his prime always got full 40 player fashion shows in floating fashion before hackers constantly ruined it."
     },
@@ -182,11 +183,11 @@ const playersArbys = [
         bio: "World destroyer was known as the best screen player for a while until more newgen screen players came around. He was very good at CV2 and graduated Gamerplayz and Fusers makerpen class twice. He was the best sumo player and that title was never taken from him. He was a very well liked, mute player who was a part of many servers such as New Vert City, Abry's and Vertabrae. He used to speak while hosting Simon Says back in 2023-2024. He was a long lasting and loyal member of game frenzy."
     },
     {
-        name: "Yeet",
+        name: "yeet",
         image: "images/yeet.jpg",
-        username: "LoudPuppy4362",
+        username: "Y_E_E_T64",
         otherNames: "N/A",
-        created: "",
+        created: "March 12th, 2024",
         quote: "",
         bio: "Yeet was a newgen to the competition community, mainly playing COAL's events. He was like mango but better. He is English and is kind of like a mini COAL."
     },
@@ -194,22 +195,13 @@ const playersArbys = [
     // Arby's but not really
 const playersArbysButNotReally = [
     {
-        name: "Andrew",
-        image: "images/andrew.jpg",
-        username: "KurtTheSloth",
-        otherNames: "Kurt",
+        name: "Bucket",
+        image: "images/bucket.jpg",
+        username: "ArcticDarks",
+        otherNames: "",
         created: "",
         quote: "",
-        bio: "Andrew Garfield's real name was Kurt, but most people just called him Andrew. He hosted TotalDramaKurt with Ace."
-    },
-    {
-        name: "Brew",
-        image: "images/rutbrew.jpg",
-        username:"rutbrew",
-        otherNames: "",
-        created: "May 22nd, 2022",
-        quote: "Hard to soar with eagles when you are surrounded by turkeys.",
-        bio: "Brew was a funny and creative Sponge bob loving player in the total drama community. He mostly played events helping out his friend FACE as much as he could. Outside of total dramas brew was a very talented builder, building maps such as the O zone,bikini bottom kelpocalypse, Monkey business and watching paint dry. But brew had a shared interest in fashion shows with his friend FACE and even created a few fashion shows such as  Outfit-Overload jungle fashion and helped FACE create FACE-FASHION which ended up being his most popular work. Brew liked sharing his creativity with his friends by making them various types of inventions and dorm skins for his friends but mostly just FACE, Brew also knew his way around with a pen because brew was great at drawing designing, creating various custom shirts and used rec room studio to create and import logos for his games. Brew likes his friend FACE."
+        bio: "Bucket was another mute, but he occasionally spoke. He was a little toxic, and his best friend was Moon. He followed Elitey around a lot, and usually voted with him. He was most known for hacking into unactive Fortnite accounts and reselling them. He once got one of his hacker friends to make an exact copy of the room 'DragonBallZPVP2', and offered it to bluepanda. But for some reason, he sent a screenshot of the copied room to the original room's creator, and him and bluepanda almost got banned by GodSeb."
     },
     {
         name: "Chad",
@@ -231,43 +223,102 @@ const playersArbysButNotReally = [
     },
     {
         name: "Fuser_",
-        image: "images/fuser.jpg"
+        image: "images/fuser.jpg",
+        username: "",
+        otherNames: "",
+        created: "",
+        quote: "",
+        bio: "",  
     },
     {
-        name: "GeeGee",
-        image: "images/geegee.jpg"
+        name: "Gee Gee",
+        image: "images/geegee.jpg",
+        username: "GioNuggetz",
+        otherNames: "Gio",
+        created: "August 28th, 2020",
+        quote: "",
+        bio: "",
     },
     {
         name: "Haunted",
-        image: "images/haunted.jpg"
+        image: "images/haunted.jpg",
+        username: "Snagrat.",
+        otherNames: "",
+        created: "March 4th, 2020",
+        quote: "",
+        bio: "",
+    },
+    {
+        name: "KurttheSloth",
+        image: "images/andrew.jpg",
+        username: "KurttheSloth",
+        otherNames: "Andrew",
+        created: "January 30th, 2022",
+        quote: "",
+        bio: "Andrew Garfield's real name was Kurt, but most people just called him Andrew. He hosted TotalDramaKurt with Ace."
     },
     {
         name: "Lynko",
-        image: "images/lynko.jpg"
+        image: "images/lynko.jpg",
+        username: "",
+        otherNames: "",
+        created: "",
+        quote: "",
+        bio: "",
     },
     {
         name: "Mango",
-        image: "images/mango.jpg"
+        image: "images/mango.jpg",
+        username: "",
+        otherNames: "",
+        created: "",
+        quote: "",
+        bio: "",
     },
     {
         name: "MoonEater",
-        image: "images/mooneater.jpg"
+        image: "images/mooneater.jpg",
+        username: "MoonEaterXD",
+        otherNames: "",
+        created: "December 25th, 2022",
+        quote: "",
+        bio: "",
     },
     {
         name: "Mr Quacker",
-        image: "images/mrquacker.jpg"
+        image: "images/mrquacker.jpg",
+        username: "",
+        otherNames: "",
+        created: "",
+        quote: "Glorpin all over it",
+        bio: "",
     },
     {
         name: "Not-Chicken",
-        image: "images/notchicken.jpg"
+        image: "images/notchicken.jpg",
+        username: "",
+        otherNames: "",
+        created: "",
+        quote: "",
+        bio: "",
     },
     {
         name: "Redfive22",
-        image: "images/redfive22.jpg"
+        image: "images/redfive22.jpg",
+        username: "",
+        otherNames: "",
+        created: "",
+        quote: "",
+        bio: "",
     },
     {
         name: "Saeed",
-        image: "images/saeed.jpg"
+        image: "images/saeed.jpg",
+        username: "",
+        otherNames: "",
+        created: "",
+        quote: "",
+        bio: "",
     },
     {
         name: "Stare",
@@ -287,34 +338,69 @@ const playersArbysButNotReally = [
     },
     {
         name: "Tyler",
-        image: "images/tyler.jpg"
+        image: "images/tyler.jpg",
+        username: "ItsTylerHamez",
+        otherNames: "",
+        created: "February 26th, 2022",
+        quote: "",
+        bio: "",
     },
     {
         name: "Vest",
-        image: "images/vest.jpg"
+        image: "images/vest.jpg",
+        username: "",
+        otherNames: "",
+        created: "",
+        quote: "",
+        bio: "",
     },
 ];
 
 const vertabrae = [
     {
         name: "Arsh",
-        image: "images/arsh.jpg"
+        image: "images/arsh.jpg",
+        username: "",
+        otherNames: "",
+        created: "",
+        quote: "",
+        bio: "",
     },
     {
         name: "Artificial",
-        image: "images/artificial.jpg"
+        image: "images/artificial.jpg",
+        username: "",
+        otherNames: "",
+        created: "",
+        quote: "",
+        bio: "",
     },
     {
         name: "Bee",
-        image: "images/bee.jpg"
+        image: "images/bee.jpg",
+        username: "honeystation",
+        otherNames: "",
+        created: "August 4th, 2020",
+        quote: "",
+        bio: "",
     },
     {
         name: "Blood",
-        image: "images/blood.jpg"
+        image: "images/blood.jpg",
+        username: "",
+        otherNames: "",
+        created: "",
+        quote: "",
+        bio: "",
     },
     {
         name: "Blueman",
-        image: "images/blueman.jpg"
+        image: "images/blueman.jpg",
+        username: "",
+        otherNames: "",
+        created: "",
+        quote: "",
+        bio: "",
     },
     {
         name: "Bounty",
@@ -340,16 +426,31 @@ const vertabrae = [
         created: "December 25, 2020",
     },
     {
-        name: "DJDuffy",
-        image: "images/djduffy.jpg"
+        name: "Duffy",
+        image: "images/djduffy.jpg",
+        username: "DjDuffy",
+        otherNames: "",
+        created: "January 1st, 2020",
+        quote: "",
+        bio: "",
     },
     {
         name: "Exi",
-        image: "images/exi.jpg"
+        image: "images/exi.jpg",
+        username: "",
+        otherNames: "",
+        created: "",
+        quote: "",
+        bio: "",
     },
     {
         name: "Flux",
-        image: "images/flux.jpg"
+        image: "images/flux.jpg",
+        username: "FLUXvibin",
+        otherNames: "",
+        created: "December 19th, 2020",
+        quote: "",
+        bio: "",
     },
     {
         name: "Gmodifire",
@@ -362,19 +463,39 @@ const vertabrae = [
     },
     {
         name: "Jackmerius",
-        image: "images/jackmerius.jpg"
+        image: "images/jackmerius.jpg",
+        username: "",
+        otherNames: "",
+        created: "",
+        quote: "",
+        bio: "",
     },
     {
         name: "Kinger",
-        image: "images/kinger.jpg"
+        image: "images/kinger.jpg",
+        username: "",
+        otherNames: "",
+        created: "",
+        quote: "",
+        bio: "",
     },
     {
         name: "Lucifer",
-        image: "images/lucifer.jpg"
+        image: "images/lucifer.jpg",
+        username: "",
+        otherNames: "",
+        created: "",
+        quote: "",
+        bio: "",
     },
     {
         name: "Markel",
-        image: "images/markel.jpg"
+        image: "images/markel.jpg",
+        username: "",
+        otherNames: "",
+        created: "",
+        quote: "",
+        bio: "",
     },
     {
         name: "MickeyG",
@@ -387,23 +508,48 @@ const vertabrae = [
     },
     {
         name: "Mr-Turtles",
-        image: "images/mrturtles.jpg"
+        image: "images/mrturtles.jpg",
+        username: "Mr-Turtles",
+        otherNames: "",
+        created: "August 16th, 2020",
+        quote: "",
+        bio: "",
     },
     {
         name: "P",
-        image: "images/p.jpg"
+        image: "images/p.jpg",
+        username: "",
+        otherNames: "",
+        created: "",
+        quote: "",
+        bio: "",
     },
     {
         name: "Paragnosia",
-        image: "images/paragnosia.jpg"
+        image: "images/paragnosia.jpg",
+        username: "",
+        otherNames: "",
+        created: "",
+        quote: "",
+        bio: "",
     },
     {
-        name: "Pizzaman",
-        image: "images/pizzaman.jpg"
+        name: "ThePizzaMan",
+        image: "images/pizzaman.jpg",
+        username: "thePizzaManIsAGamer",
+        otherNames: "PizzaMan",
+        created: "June 9th, 2021",
+        quote: "",
+        bio: "",
     },
     {
         name: "Ryleigh",
-        image: "images/ryleigh.jpg"
+        image: "images/ryleigh.jpg",
+        username: "",
+        otherNames: "",
+        created: "",
+        quote: "",
+        bio: "",
     },
     {
         name: "Strard",
@@ -425,11 +571,21 @@ const vertabrae = [
     },
     {
         name: "Tanner",
-        image: "images/tanner.jpg"
+        image: "images/tanner.jpg",
+        username: "Tannerlololz",
+        otherNames: "",
+        created: "February 5th, 2021",
+        quote: "",
+        bio: "",
     },
     {
         name: "ToadGuys",
-        image: "images/toadguys.jpg"
+        image: "images/toadguys.jpg",
+        username: "toadrecroom",
+        otherNames: "Griefer",
+        created: "October 24th 2020",
+        quote: "",
+        bio: "",
     },
     {
         name: "TomTheBomb",
@@ -451,18 +607,33 @@ const vertabrae = [
     },
     {
         name: "Unborn",
-        image: "images/unborn.jpg"
+        image: "images/unborn.jpg",
+        username: "",
+        otherNames: "",
+        created: "",
+        quote: "",
+        bio: "",
     },
     {
         name: "Unpainted Henry",
-        image: "images/unpaintedhenry.jpg"
+        image: "images/unpaintedhenry.jpg",
+        username: "UnpaintedHenry",
+        otherNames: "",
+        created: "March 26th, 2019",
+        quote: "",
+        bio: "",
     },
 ];
 
 const randomsButNotReally = [
     {
         name: "Adam",
-        image: "images/adam.jpg"
+        image: "images/adam.jpg",
+        username: "",
+        otherNames: "",
+        created: "",
+        quote: "",
+        bio: "",
     },
     {
         name: "BartSimBro",
@@ -475,161 +646,346 @@ const randomsButNotReally = [
     },
     {
         name: "Beans",
-        image: "images/beans.jpg"
+        image: "images/beans.jpg",
+        username: "",
+        otherNames: "",
+        created: "",
+        quote: "",
+        bio: "",
     },
     {
         name: "BeautifulDeer",
-        image: "images/beautifuldeer.jpg"
+        image: "images/beautifuldeer.jpg",
+        username: "",
+        otherNames: "",
+        created: "",
+        quote: "",
+        bio: "",
     },
     {
         name: "BoggyBoy",
-        image: "images/boggybog.jpg"
+        image: "images/boggybog.jpg",
+        username: "",
+        otherNames: "",
+        created: "",
+        quote: "",
+        bio: "",
     },
     {
         name: "BoomerGK",
-        image: "images/boomergk.jpg"
+        image: "images/boomergk.jpg",
+        username: "",
+        otherNames: "",
+        created: "",
+        quote: "",
+        bio: "",
     },
     {
         name: "BrightFalcon",
-        image: "images/brightfalcon.jpg"
+        image: "images/brightfalcon.jpg",
+        username: "",
+        otherNames: "",
+        created: "",
+        quote: "",
+        bio: "",
     },
     {
         name: "Celestial",
-        image: "images/celestial.jpg"
+        image: "images/celestial.jpg",
+        username: "",
+        otherNames: "",
+        created: "",
+        quote: "",
+        bio: "",
     },
     {
         name: "Cloaker",
-        image: "images/cloaker.jpg"
+        image: "images/cloaker.jpg",
+        username: "",
+        otherNames: "",
+        created: "",
+        quote: "",
+        bio: "",
     },
     {
         name: "ColinTheThing",
-        image: "images/colinthething.jpg"
+        image: "images/colinthething.jpg",
+        username: "",
+        otherNames: "",
+        created: "",
+        quote: "",
+        bio: "",
     },
     {
         name: "DanielGaming",
-        image: "images/danielgaming.jpg"
+        image: "images/danielgaming.jpg",
+        username: "",
+        otherNames: "",
+        created: "",
+        quote: "",
+        bio: "",
     },
     {
         name: "Delta",
-        image: "images/delta.jpg"
+        image: "images/delta.jpg",
+        username: "",
+        otherNames: "",
+        created: "",
+        quote: "",
+        bio: "",
     },
     {
         name: "DeputyDog",
-        image: "images/deputydog.jpg"
+        image: "images/deputydog.jpg",
+        username: "DEPUTYDOG6969",
+        otherNames: "",
+        created: "September 20th, 2023",
+        quote: "",
+        bio: "",
     },
     {
         name: "DioBrandoGaming",
-        image: "images/diobrandogaming.jpg"
+        image: "images/diobrandogaming.jpg",
+        username: "",
+        otherNames: "",
+        created: "",
+        quote: "",
+        bio: "",
     },
     {
         name: "eonim",
-        image: "images/eonim.jpg"
+        image: "images/eonim.jpg",
+        username: "",
+        otherNames: "",
+        created: "",
+        quote: "",
+        bio: "",
     },
    
     {
         name: "Finn",
-        image: "images/finn.jpg"
+        image: "images/finn.jpg",
+        username: "",
+        otherNames: "",
+        created: "",
+        quote: "",
+        bio: "",
     },
     {
         name: "Fishy",
-        image: "images/finn.jpg"
+        image: "images/finn.jpg",
+        username: "",
+        otherNames: "",
+        created: "",
+        quote: "",
+        bio: "",
     },
     {
         name: "Foosen",
-        image: "images/foosen.jpg"
+        image: "images/foosen.jpg",
+        username: "Foosen",
+        otherNames: "",
+        created: "December 31st, 2021",
+        quote: "",
+        bio: "",
     },
     {
         name: "FreddyGamer",
-        image: "images/freddygamer.jpg"
+        image: "images/freddygamer.jpg",
+        username: "",
+        otherNames: "",
+        created: "",
+        quote: "",
+        bio: "",
     },
     {
         name: "Frosted",
-        image: "images/frosted.jpg"
+        image: "images/frosted.jpg",
+        username: "",
+        otherNames: "",
+        created: "",
+        quote: "",
+        bio: "",
     },
     {
-        name: "Gerfy",
+        name: "gerfy",
         image: "images/gerfy.jpg",
-        username: "GerfyGub",
-        otherNames: "Professor Frube",
+        username: "gerfy.",
+        otherNames: "GerfyGub, Professor Frube",
         created: "February 12, 2021",
         quote: "STUFF MAN GUY.",
         bio: "Gerfy was an OG total drama player, winning total drama gmod against Mr-Turtles in its early days. He was very chill and well liked by majority of the community. He worked for Roxy as a cohost in LastToLeave where he basically did nothing. He was very good and making and beating parkour and was a part of stomp toasts parkour prodigy discord server reaching the Grandmaster rank."
     },
     {
         name: "God",
-        image: "images/g.jpg"
+        image: "images/g.jpg",
+        username: "",
+        otherNames: "",
+        created: "",
+        quote: "",
+        bio: "",
     },
     {
         name: "GodDudeBro",
-        image: "images/goddudebro.jpg"
+        image: "images/goddudebro.jpg",
+        username: "",
+        otherNames: "",
+        created: "",
+        quote: "",
+        bio: "",
     },
     {
         name: "Gojo",
-        image: "images/gojo.jpg"
+        image: "images/gojo.jpg",
+        username: "",
+        otherNames: "",
+        created: "",
+        quote: "",
+        bio: "",
     },
     {
         name: "GoldenAceFazbear",
-        image: "images/goldenacefazbear.jpg"
+        image: "images/goldenacefazbear.jpg",
+        username: "",
+        otherNames: "",
+        created: "",
+        quote: "",
+        bio: "",
     },
     {
         name: "Google",
-        image: "images/google.jpg"
+        image: "images/google.jpg",
+        username: "",
+        otherNames: "",
+        created: "",
+        quote: "",
+        bio: "",
     },
     {
         name: "GunVR",
-        image: "images/gunvr.jpg"
+        image: "images/gunvr.jpg",
+        username: "",
+        otherNames: "",
+        created: "",
+        quote: "",
+        bio: "",
     },
     {
-        name: "HappyBunny7787",
-        image: "images/happybunny.jpg"
+        name: "Happybunny7787",
+        image: "images/happybunny.jpg",
+        username: "Happybunny7787",
+        otherNames: "",
+        created: "November 18th 2022",
+        quote: "",
+        bio: "",
     },
     {
         name: "IHateCriminals",
-        image: "images/ihatecriminals.jpg"
+        image: "images/ihatecriminals.jpg",
+        username: "",
+        otherNames: "",
+        created: "",
+        quote: "",
+        bio: "",
     },
     {
         name: "IAmAHotDog",
-        image: "images/iamahotdog.jpg"
+        image: "images/iamahotdog.jpg",
+        username: "",
+        otherNames: "",
+        created: "",
+        quote: "",
+        bio: "",
     },
     {
-        name: "Interstellarg",
-        image: "images/interstellarg.jpg"
+        name: "interstellarg",
+        image: "images/interstellarg.jpg",
+        username: "interstellarg",
+        otherNames: "",
+        created: "December 28th 2021",
+        quote: "",
+        bio: "",
     },
     {
         name: "JGA2023",
-        image: "images/jga2023.jpg"
+        image: "images/jga2023.jpg",
+        username: "JOSHUAPERDIGON",
+        otherNames: "",
+        created: "February 13th 2024",
+        quote: "",
+        bio: "",
     },
     {
         name: "Kali",
-        image: "images/kali.jpg"
+        image: "images/kali.jpg",
+        username: "",
+        otherNames: "",
+        created: "",
+        quote: "",
+        bio: "",
     },
     {
         name: "Kdawg",
-        image: "images/kdawg.jpg"
+        image: "images/kdawg.jpg",
+        username: "",
+        otherNames: "",
+        created: "",
+        quote: "",
+        bio: "",
     },
     {
         name: "King Egg",
-        image: "images/kingegg.jpg"
+        image: "images/kingegg.jpg",
+        username: "",
+        otherNames: "",
+        created: "",
+        quote: "",
+        bio: "",
     },
     {
         name: "Kirra",
-        image: "images/kirra.jpg"
+        image: "images/kirra.jpg",
+        username: "",
+        otherNames: "",
+        created: "",
+        quote: "",
+        bio: "",
     },
     {
         name: "LUWE",
-        image: "images/luwe.jpg"
+        image: "images/luwe.jpg",
+        username: "",
+        otherNames: "",
+        created: "",
+        quote: "",
+        bio: "",
     },
     {
         name: "LazyOne",
-        image: "images/lazyone.jpg"
+        image: "images/lazyone.jpg",
+        username: "",
+        otherNames: "",
+        created: "",
+        quote: "",
+        bio: "",
     },
     {
         name: "Lexxus",
-        image: "images/lexxus.jpg"
+        image: "images/lexxus.jpg",
+        username: "",
+        otherNames: "",
+        created: "",
+        quote: "",
+        bio: "",
     },
     {
         name: "Luna",
-        image: "images/luna.jpg"
+        image: "images/luna.jpg",
+        username: "",
+        otherNames: "",
+        created: "",
+        quote: "",
+        bio: "",
     },
     {
         name: "MarcoPolo",
@@ -642,99 +998,219 @@ const randomsButNotReally = [
     },
     {
         name: "Max",
-        image: "images/max.jpg"
+        image: "images/max.jpg",
+        username: "",
+        otherNames: "",
+        created: "",
+        quote: "",
+        bio: "",
     },
     {
         name: "Meeps",
-        image: "images/meeps.jpg"
+        image: "images/meeps.jpg",
+        username: "",
+        otherNames: "",
+        created: "",
+        quote: "",
+        bio: "",
     },
     {
         name: "Megaman",
-        image: "images/megaman.jpg"
+        image: "images/megaman.jpg",
+        username: "",
+        otherNames: "",
+        created: "",
+        quote: "",
+        bio: "",
     },
     {
         name: "Million Dolla",
-        image: "images/milliondolla.jpg"
+        image: "images/milliondolla.jpg",
+        username: "",
+        otherNames: "",
+        created: "",
+        quote: "",
+        bio: "",
     },
     {
         name: "Mr. R.R.",
-        image: "images/mrrr.jpg"
+        image: "images/mrrr.jpg",
+        username: "",
+        otherNames: "",
+        created: "",
+        quote: "",
+        bio: "",
     },
     {
         name: "MrError",
-        image: "images/mrerror.jpg"
+        image: "images/mrerror.jpg",
+        username: "",
+        otherNames: "",
+        created: "",
+        quote: "",
+        bio: "",
     },
     {
         name: "MuscleMan",
-        image: "images/muscleman.jpg"
+        image: "images/muscleman.jpg",
+        username: "",
+        otherNames: "",
+        created: "",
+        quote: "",
+        bio: "",
     },
     {
-        name: "NewSeaGirl",
-        image: "images/newseagirl.jpg"
+        name: "Newseagirl",
+        image: "images/newseagirl.jpg",
+        username: "newseagirl",
+        otherNames: "",
+        created: "September 1st, 2024",
+        quote: "BIG DADDY FOOSEN?! IS SO TUFF",
+        bio: "",
     },
     {
         name: "NotOwner",
-        image: "images/notowner.jpg"
+        image: "images/notowner.jpg",
+        username: "",
+        otherNames: "",
+        created: "",
+        quote: "",
+        bio: "",
     },
     {
         name: "Obeyed",
-        image: "images/obeyed.jpg"
+        image: "images/obeyed.jpg",
+        username: "",
+        otherNames: "",
+        created: "",
+        quote: "",
+        bio: "",
     },
     {
         name: "Penguin",
-        image: "images/penguin.jpg"
+        image: "images/penguin.jpg",
+        username: "",
+        otherNames: "",
+        created: "",
+        quote: "",
+        bio: "",
     },
     {
         name: "PepperzVR",
-        image: "images/pepperzvr.jpg"
+        image: "images/pepperzvr.jpg",
+        username: "",
+        otherNames: "",
+        created: "",
+        quote: "",
+        bio: "",
     },
     {
         name: "Phoenix",
-        image: "images/phoenix.jpg"
+        image: "images/phoenix.jpg",
+        username: "",
+        otherNames: "",
+        created: "",
+        quote: "",
+        bio: "",
     },
     {
         name: "Pizza",
-        image: "images/pizza.jpg"
+        image: "images/pizza.jpg",
+        username: "",
+        otherNames: "",
+        created: "",
+        quote: "",
+        bio: "",
     },
     {
         name: "Princess Peach",
-        image: "images/princesspeach.jpg"
+        image: "images/princesspeach.jpg",
+        username: "",
+        otherNames: "",
+        created: "",
+        quote: "",
+        bio: "",
     },
     {
         name: "RandomCBH",
-        image: "images/randomcbh.jpg"
+        image: "images/randomcbh.jpg",
+        username: "",
+        otherNames: "",
+        created: "",
+        quote: "",
+        bio: "",
     },
     {
         name: "RudeGod",
-        image: "images/rudegod.jpg"
+        image: "images/rudegod.jpg",
+        username: "",
+        otherNames: "",
+        created: "",
+        quote: "",
+        bio: "",
     },
     {
         name: "Sammy",
-        image: "images/sammy.jpg"
+        image: "images/sammy.jpg",
+        username: "",
+        otherNames: "",
+        created: "",
+        quote: "",
+        bio: "",
     },
     {
         name: "Samo",
-        image: "images/samo.jpg"
+        image: "images/samo.jpg",
+        username: "",
+        otherNames: "",
+        created: "",
+        quote: "",
+        bio: "",
     },
     {
         name: "SamTheKnight",
-        image: "images/samtheknight.jpg"
+        image: "images/samtheknight.jpg",
+        username: "",
+        otherNames: "",
+        created: "",
+        quote: "",
+        bio: "",
     },
     {
         name: "SolarElement",
-        image: "images/solarelement.jpg"
+        image: "images/solarelement.jpg",
+        username: "",
+        otherNames: "",
+        created: "",
+        quote: "",
+        bio: "",
     },
     {
         name: "Stealth",
-        image: "images/stealth.jpg"
+        image: "images/stealth.jpg",
+        username: "",
+        otherNames: "",
+        created: "",
+        quote: "",
+        bio: "",
     },
     {
         name: "SturdyDog",
-        image: "images/sturdydog.jpg"
+        image: "images/sturdydog.jpg",
+        username: "SturdyDog7851",
+        otherNames: "",
+        created: "December 25th, 2022",
+        quote: "",
+        bio: "",
     },
     {
         name: "Suichi",
-        image: "images/suichi.jpg"
+        image: "images/suichi.jpg",
+        username: "",
+        otherNames: "",
+        created: "",
+        quote: "",
+        bio: "",
     },
     {
         name: "VTR",
@@ -742,95 +1218,209 @@ const randomsButNotReally = [
         username: "ITSVTR",
         otherNames: "VeggieTalesRaymond",
         created: "April 28, 2020",
-        quote: "B-burbe- pff what am i even saying rn???",
+        quote: "",
         bio: ""
     },
     {
         name: "Vest",
-        image: "images/vest.jpg"
+        image: "images/vest.jpg",
+        username: "",
+        otherNames: "",
+        created: "",
+        quote: "",
+        bio: "",
     },
     {
         name: "Wailsniped",
-        image: "images/adam.jpg"
+        image: "images/adam.jpg",
+        username: "",
+        otherNames: "",
+        created: "",
+        quote: "",
+        bio: "",
     },
     {
         name: "Wildfire",
-        image: "images/wildfire.jpg"
+        image: "images/wildfire.jpg",
+        username: "",
+        otherNames: "",
+        created: "",
+        quote: "",
+        bio: "",
     },
     {
         name: "YNGBilly",
-        image: "images/yngbilly.jpg"
+        image: "images/yngbilly.jpg",
+        username: "",
+        otherNames: "",
+        created: "",
+        quote: "",
+        bio: "",
     },
     {
         name: "ZKeeper",
-        image: "images/adam.jpg"
+        image: "images/adam.jpg",
+        username: "",
+        otherNames: "",
+        created: "",
+        quote: "",
+        bio: "",
     },
 ];
 
 const randoms = [
     {
         name: "AdorableCrane",
-        image: "images/adorablecrane.jpg"
+        image: "images/adorablecrane.jpg",
+        username: "",
+        otherNames: "",
+        created: "",
+        quote: "",
+        bio: "",
     },
     {
         name: "Annoying",
-        image: "images/annoying.jpg"
+        image: "images/annoying.jpg",
+        username: "",
+        otherNames: "",
+        created: "",
+        quote: "",
+        bio: "",
     },
     {
         name: "BID",
-        image: "images/bid.jpg"
+        image: "images/bid.jpg",
+        username: "",
+        otherNames: "",
+        created: "",
+        quote: "",
+        bio: "",
     },
     {
         name: "Bean",
-        image: "images/bean.jpg"
+        image: "images/bean.jpg",
+        username: "",
+        otherNames: "",
+        created: "",
+        quote: "",
+        bio: "",
     },
     {
         name: "Bemb",
-        image: "images/bemb.jpg"
+        image: "images/bemb.jpg",
+        username: "",
+        otherNames: "",
+        created: "",
+        quote: "",
+        bio: "",
     },
     {
         name: "Boltz",
-        image: "images/boltz.jpg"
+        image: "images/boltz.jpg",
+        username: "",
+        otherNames: "",
+        created: "",
+        quote: "",
+        bio: "",
     },
     {
         name: "Brian Moser",
-        image: "images/brianmoser.jpg"
+        image: "images/brianmoser.jpg",
+        username: "",
+        otherNames: "",
+        created: "",
+        quote: "",
+        bio: "",
     },
     {
         name: "Bubbles",
-        image: "images/bubbles.jpg"
+        image: "images/bubbles.jpg",
+        username: "",
+        otherNames: "",
+        created: "",
+        quote: "",
+        bio: "",
+    },
+    {
+        name: "CalmCricket",
+        image: "images/calmcricket.jpg",
+        username: "CalmCricket3719",
+        otherNames: "",
+        created: "Fabruary 20th, 2022",
+        quote: "",
+        bio: "",
     },
     {
         name: "CK",
-        image: "images/ck.jpg"
+        image: "images/ck.jpg",
+        username: "",
+        otherNames: "",
+        created: "",
+        quote: "",
+        bio: "",
     },
     {
         name: "CK2",
-        image: "images/ck2.jpg"
+        image: "images/ck2.jpg",
+        username: "",
+        otherNames: "",
+        created: "",
+        quote: "",
+        bio: "",
     },
     {
         name: "Caillou",
-        image: "images/caillou.jpg"
+        image: "images/caillou.jpg",
+        username: "",
+        otherNames: "",
+        created: "",
+        quote: "",
+        bio: "",
     },
     {
         name: "CallMeCoolBoy",
-        image: "images/callmecoolboy.jpg"
+        image: "images/callmecoolboy.jpg",
+        username: "",
+        otherNames: "",
+        created: "",
+        quote: "",
+        bio: "",
     },
     {
         name: "CallMeGamer",
-        image: "images/callmegamer.jpg"
+        image: "images/callmegamer.jpg",
+        username: "",
+        otherNames: "",
+        created: "",
+        quote: "",
+        bio: "",
     },
     {
         name: "CarterIsBritish",
-        image: "images/carterisbritish.jpg"
+        image: "images/carterisbritish.jpg",
+        username: "",
+        otherNames: "",
+        created: "",
+        quote: "",
+        bio: "",
     },
     {
         name: "CharlieDouble",
-        image: "images/charliedouble.jpg"
+        image: "images/charliedouble.jpg",
+        username: "",
+        otherNames: "",
+        created: "",
+        quote: "",
+        bio: "",
     },
     {
         name: "ChonkiCat",
-        image: "images/chonkicat.jpg"
+        image: "images/chonkicat.jpg",
+        username: "",
+        otherNames: "",
+        created: "",
+        quote: "",
+        bio: "",
     },
     {
         name: "ColleenB",
@@ -843,24 +1433,39 @@ const randoms = [
     },
     {
         name: "Daisy Mae",
-        image: "images/daisymae.jpg"
+        image: "images/daisymae.jpg",
+        username: "",
+        otherNames: "",
+        created: "",
+        quote: "",
+        bio: "",
     },
     {
         name: "Dre",
-        image: "images/dre.jpg"
+        image: "images/dre.jpg",
+        username: "",
+        otherNames: "",
+        created: "",
+        quote: "",
+        bio: "",
     },
     {
         name: "Eddie Munson",
         image: "images/eddiemunson.jpg",
-        username: "Teodore",
+        username: "TeodoreC",
         otherNames: "Tiddles, Theodore, Eddie Munson",
-        created: "N/A",
+        created: "October 14th, 2025",
         quote: "N/A",
         bio: "Teodore was found in a random rec centre by Memegod2304. His first appearence was in Elitey's last to leave when Meme randomly invited his friendslist and he joined. People found him ammusing because he was a random little child. After this point he actively joined all sorts of competition events but he unfortunately never won any. He also really liked roleplay games and made his own last to fall."
     },
     {
         name: "Ellipsis",
-        image: "images/ellipsis.jpg"
+        image: "images/ellipsis.jpg",
+        username: "",
+        otherNames: "",
+        created: "",
+        quote: "",
+        bio: "",
     },
     {
         name: "Epicotter",
@@ -891,11 +1496,21 @@ const randoms = [
     },
     {
         name: "Flipperdee",
-        image: "images/flipperdee.jpg"
+        image: "images/flipperdee.jpg",
+        username: "",
+        otherNames: "",
+        created: "",
+        quote: "",
+        bio: "",
     },
     {
         name: "Fodo",
-        image: "images/fodo.jpg"
+        image: "images/fodo.jpg",
+        username: "Fodo0.0",
+        otherNames: "",
+        created: "May 26th, 2022",
+        quote: "",
+        bio: "",
     },
     {
         name: "FriendlyHampster",
@@ -908,23 +1523,48 @@ const randoms = [
     },
     {
         name: "Grandma",
-        image: "images/grandma.jpg"
+        image: "images/grandma.jpg",
+        username: "",
+        otherNames: "",
+        created: "",
+        quote: "",
+        bio: "",
     },
     {
         name: "Grandpa Joe",
-        image: "images/grandpajoe.jpg"
+        image: "images/grandpajoe.jpg",
+        username: "",
+        otherNames: "",
+        created: "",
+        quote: "",
+        bio: "",
     },
     {
         name: "GreenMoss",
-        image: "images/greenmoss.jpg"
+        image: "images/greenmoss.jpg",
+        username: "",
+        otherNames: "",
+        created: "",
+        quote: "",
+        bio: "",
     },
     {
         name: "HarryIs",
-        image: "images/harryis.jpg"
+        image: "images/harryis.jpg",
+        username: "",
+        otherNames: "",
+        created: "",
+        quote: "",
+        bio: "",
     },
     {
         name: "HeideF",
-        image: "images/heidef.jpg"
+        image: "images/heidef.jpg",
+        username: "",
+        otherNames: "",
+        created: "",
+        quote: "",
+        bio: "",
     },
     {
         name: "IndianMan",
@@ -937,15 +1577,30 @@ const randoms = [
     },
     {
         name: "Junay",
-        image: "images/junay.jpg"
+        image: "images/junay.jpg",
+        username: "",
+        otherNames: "",
+        created: "",
+        quote: "",
+        bio: "",
     },
     {
         name: "Kiwi",
-        image: "images/kiwi.jpg"
+        image: "images/kiwi.jpg",
+        username: "",
+        otherNames: "",
+        created: "",
+        quote: "",
+        bio: "",
     },
     {
         name: "Kleugs",
-        image: "images/kleugs.jpg"
+        image: "images/kleugs.jpg",
+        username: "",
+        otherNames: "",
+        created: "",
+        quote: "",
+        bio: "",
     },
     {
         name: "LilTiger",
@@ -959,7 +1614,12 @@ const randoms = [
     },
     {
         name: "LukeNukeBoy",
-        image: "images/lukenukeboy.jpg"
+        image: "images/lukenukeboy.jpg",
+        username: "",
+        otherNames: "",
+        created: "",
+        quote: "",
+        bio: "",
     },
     {
         name: "Mariana",
@@ -972,35 +1632,75 @@ const randoms = [
     },
     {
         name: "Maya",
-        image: "images/maya.jpg"
+        image: "images/maya.jpg",
+        username: "",
+        otherNames: "",
+        created: "",
+        quote: "",
+        bio: "",
     },
     {
         name: "Moon",
-        image: "images/moon.jpg"
+        image: "images/moon.jpg",
+        username: "",
+        otherNames: "",
+        created: "",
+        quote: "",
+        bio: "",
     },
     {
         name: "MrDragon",
-        image: "images/mrdragon.jpg"
+        image: "images/mrdragon.jpg",
+        username: "",
+        otherNames: "",
+        created: "",
+        quote: "",
+        bio: "",
     },
     {
         name: "MrSharky",
-        image: "images/mrsharky.jpg"
+        image: "images/mrsharky.jpg",
+        username: "",
+        otherNames: "",
+        created: "",
+        quote: "",
+        bio: "",
     },
     {
         name: "Prism",
-        image: "images/prism.jpg"
+        image: "images/prism.jpg",
+        username: "",
+        otherNames: "",
+        created: "",
+        quote: "",
+        bio: "",
     },
     {
         name: "Raymond",
-        image: "images/raymond.jpg"
+        image: "images/raymond.jpg",
+        username: "",
+        otherNames: "",
+        created: "",
+        quote: "",
+        bio: "",
     },
     {
         name: "SadNoodle",
-        image: "images/sadnoodle.jpg"
+        image: "images/sadnoodle.jpg",
+        username: "",
+        otherNames: "",
+        created: "",
+        quote: "",
+        bio: "",
     },
     {
         name: "SeaBinkie",
-        image: "images/seabinky.jpg"
+        image: "images/seabinky.jpg",
+        username: "",
+        otherNames: "",
+        created: "",
+        quote: "",
+        bio: "",
     },
     {
         name: "Soleil",
@@ -1013,11 +1713,21 @@ const randoms = [
     },
     {
         name: "Son Pug",
-        image: "images/son pug.jpg"
+        image: "images/son pug.jpg",
+        username: "",
+        otherNames: "",
+        created: "",
+        quote: "",
+        bio: "",
     },
     {
         name: "Spin",
-        image: "images/spin.jpg"
+        image: "images/spin.jpg",
+        username: "",
+        otherNames: "",
+        created: "",
+        quote: "",
+        bio: "",
     },
     {
         name: "SquishyPenguin",
@@ -1030,39 +1740,93 @@ const randoms = [
     },
     {
         name: "Sunny",
-        image: "images/sunny.jpg"
+        image: "images/sunny.jpg",
+        username: "",
+        otherNames: "",
+        created: "",
+        quote: "",
+        bio: "",
     },
     {
         name: "SweetVR",
-        image: "images/sweetvr.jpg"
+        image: "images/sweetvr.jpg",
+        username: "",
+        otherNames: "",
+        created: "",
+        quote: "",
+        bio: "",
+    },
+    {
+        name: "TTAX EVASION",
+        image: "images/taxevasion.jpg",
+        username: "TAX..EVASION",
+        otherNames: "",
+        created: "April 27th, 2021",
+        quote: "",
+        bio: "",
     },
     {
         name: "The Wonder Twins",
-        image: "thewondertwins.jpg"
+        image: "thewondertwins.jpg",
+        username: "",
+        otherNames: "",
+        created: "",
+        quote: "",
+        bio: "",
     },
     {
         name: "VOID",
-        image: "images/void.jpg"
+        image: "images/void.jpg",
+        username: "",
+        otherNames: "",
+        created: "",
+        quote: "",
+        bio: "",
     },
     {
         name: "VampireSouls",
-        image: "vampiresouls.jpg"
+        image: "vampiresouls.jpg",
+        username: "",
+        otherNames: "",
+        created: "",
+        quote: "",
+        bio: "",
     },
     {
         name: "VeinyDih",
-        image: "images/veinydih.jpg"
+        image: "images/veinydih.jpg",
+        username: "",
+        otherNames: "",
+        created: "",
+        quote: "",
+        bio: "",
     },
     {
         name: "Veronsaw",
-        image: "images/veronsaw.jpg"
+        image: "images/veronsaw.jpg",
+        username: "Veronsaw",
+        otherNames: "",
+        created: "December 5th, 2024",
+        quote: "",
+        bio: "",
     },
     {
         name: "Vocaloids",
-        image: "images/adorablecrane.jpg"
+        image: "images/adorablecrane.jpg",
+        username: "Voca.Loids",
+        otherNames: "",
+        created: "January 17th, 2024",
+        quote: "",
+        bio: "",
     },
     {
         name: "WindowWeeza",
-        image: "images/windowweeza.jpg"
+        image: "images/windowweeza.jpg",
+        username: "",
+        otherNames: "",
+        created: "",
+        quote: "",
+        bio: "",
     },
 ]
 
